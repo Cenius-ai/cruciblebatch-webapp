@@ -1,0 +1,9 @@
+# CrucibleBatch runtime requirements.
+#
+# Intentionally empty: the tool is standard library only (argparse, json, os,
+# sys, tempfile, math, datetime, re, contextlib). There is nothing to download,
+# no build step and no network access at any point, so `pip install -r
+# requirements.txt` is a no-op.
+#
+# The test runner is declared separately, in requirements-dev.txt, so the
+# shipped tool never pulls a third-party package at run time.

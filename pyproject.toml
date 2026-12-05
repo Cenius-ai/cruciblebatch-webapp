@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cruciblebatch"
+version = "1.0.0"
+description = "Foundry melt charge calculator by alloy, scrap-to-ingot ratio log and pour temperature checklist"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["foundry", "melting", "charge", "alloy", "pour-temperature"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Manufacturing",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business",
+]
+# Standard library only: no runtime dependencies by design.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.3"]
+
+[project.scripts]
+cruciblebatch = "cruciblebatch:main"
+
+[tool.setuptools]
+py-modules = ["cruciblebatch"]
