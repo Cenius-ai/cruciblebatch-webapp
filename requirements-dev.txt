@@ -1,0 +1,10 @@
+# Optional developer requirements: only needed to run the suite with pytest.
+#
+#   pip install -r requirements-dev.txt
+#   python3 -m pytest tests -q
+#
+# The suite is written against the standard library's unittest as well, so this
+# file is not required:
+#
+#   python3 -m unittest discover -s tests
+pytest==8.3.3
